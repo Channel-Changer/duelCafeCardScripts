@@ -2,11 +2,11 @@
   {
     "conditions":{
       "prev_zone":2
-    }
+    },
     "trigger":3,
-    "msg":"Resolve $name's effect after banishing for cost?",
+    "msg":"Resolve $name's GY effect?",
     "options":[
-      "label=Add 1 \"Angelechy\" Spell/Trap from your Deck to your Hand except $name¬search(0, 255, [0], \"NAME == %angelechy% && IS_SPELL_OR_TRAP && NAME != $name\")"
+      "label=Add 1 \"Angelechy\" Spell/Trap from your Deck to your hand, except \"$name\"¬search(0,255,[0],\"IS_SPELL_OR_TRAP && NAME == %Angelechy% && NAME != $name\")"
     ]
   }
 ]
