@@ -2,7 +2,7 @@
   {
     "msg":"Resolve $name's ignition effect?",
     "options":[
-      "label=Add 1 \"Tenpai Dragon\" monster from your Deck to your hand, then discard 1 card¬search(0, 255, [0], \"NAME == %tenpai dragon% && IS_MONSTER\")"
+      "label=Add 1 \"Tenpai Dragon\" monster from your Deck to your hand¬search(0,255,[0],\"IS_MONSTER && NAME == %Tenpai Dragon%\")"
     ]
   }
 ]
