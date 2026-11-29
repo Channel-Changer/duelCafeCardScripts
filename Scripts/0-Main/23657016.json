@@ -2,7 +2,7 @@
   {
     "conditions":{
       "prev_range":[10,14]
-    }
+    },
     "trigger":2,
     "msg":"Resolve $name's ignition effect?",
     "options":[
