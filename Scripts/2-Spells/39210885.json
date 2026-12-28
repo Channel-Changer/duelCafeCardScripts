@@ -1,9 +1,8 @@
 "commands":[
     {
         "trigger":9,
-        "msg":"Resolve $name's effect?",
         "options":[
-            "label=Add 1 \"Vaalmonica\" monster from your Deck to your hand¬search(0, 255, [0], \"NAME == %Vaalmonica% && LVL >= 0\")"
+            "label=Add 1 \"Vaalmonica\" monster from your Deck to your hand¬search(0,255,[0],\"IS_MONSTER && NAME == %Vaalmonica% && LVL >= 0\")"
         ]
     }
 ]
