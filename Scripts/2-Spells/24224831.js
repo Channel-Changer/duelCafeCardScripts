@@ -6,7 +6,7 @@
         },
         "trigger_range":[20,24],
         "options":[
-            "label=Banish 1 monster from your opponent's GY¬debug¬search(102,103,[102],\"IS_MONSTER\")"
+            "label=Banish 1 monster from your opponent's GY¬search(102,103,[102],\"IS_MONSTER\")"
         ]
     }
 ]
