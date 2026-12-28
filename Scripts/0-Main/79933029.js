@@ -21,7 +21,7 @@ const spellCondition = "IS_SPELL_OR_TRAP && NAME == %$archetype% && FRAME == %qu
         },
         "msg":"Resolve $name's ignition effect?",
         "options":[
-            "label=Target 1 \"$archetype\" Quick-Play Spell in your GY; Special Summon 1 Xyz Monster from your Extra Deck that mentions that card, using this card you control as material, then attach that Spell to it¬search(2,255,[2],\"$spellCondition\")¬then¬break_if(\"$numSearched != 1\")¬log(\"$name_searched\")¬search(1,255,[1],\"DESC == %$name_searched%\")"
+            "label=Target 1 \"$archetype\" Quick-Play Spell in your GY; Special Summon 1 Xyz Monster from your Extra Deck that mentions that card, using this card you control as material, then attach that Spell to it¬search(2,255,[2],\"$spellCondition\")¬then¬break_if(\"$num_searched != 1\")¬search(1,255,[1],\"DESC == %$name_searched%\")"
         ]
     }
 ]
