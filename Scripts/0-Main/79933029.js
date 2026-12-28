@@ -20,9 +20,6 @@ const spellCondition = "IS_SPELL_OR_TRAP && NAME == %$archetype% && FRAME == %qu
                 {
                     "control_self":"$spellCondition",
                     "zone":2
-                },
-                {
-                    "prev_range":[10,14]
                 }
             ]
         },
