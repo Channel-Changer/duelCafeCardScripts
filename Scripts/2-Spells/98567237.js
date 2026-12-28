@@ -1,4 +1,4 @@
-const archetyep = "Fiendsmith";
+const archetype = "Fiendsmith";
 const fusionCondition = "IS_MONSTER && TYPES == fusion && NAME == %$archetype%";
 
 "commands":[
@@ -22,7 +22,7 @@ const fusionCondition = "IS_MONSTER && TYPES == fusion && NAME == %$archetype%";
         },
         "trigger_range":[3],
         "options":[
-            "label=Fusion Summon 1 \"Fiendsmith\" Fusion Monster from your Extra Deck¬search(1,255,[1],\"$fusionCondition\")"
+            "label=Fusion Summon 1 \"$archetype\" Fusion Monster from your Extra Deck¬search(1,255,[1],\"$fusionCondition\")"
         ]
     }
 ]
