@@ -3,8 +3,40 @@ const searchCondition = "IS_MONSTER && LVL == 1 && NAME == %Purrely%";
 "commands":[
     {
         "conditions":{
-            "control_self":"$searchCondition",
-            "zone":0
+            "AND":[
+                {
+                    "control_self":"$searchCondition",
+                    "zone":0
+                },
+                {
+                    "OR":[
+                        {
+                            "control_self":0,
+                            "zone_range":[8,14]
+                        },
+                        {
+                            "control_opp":0,
+                            "zone_range":[8,14]
+                        },
+                        {
+                            "control_self":0,
+                            "zone":108
+                        },
+                        {
+                            "control_opp":0,
+                            "zone":108
+                        },
+                        {
+                            "control_self":0,
+                            "zone_range":[20,24]
+                        },
+                        {
+                            "control_opp":0,
+                            "zone_range":[20,24]
+                        }
+                    ]
+                }
+            ]
         },
         "trigger_range":[20,24],
         "options":[
