@@ -13,6 +13,10 @@
                 break_if("$desc_searched == %_searched");
                 break_if("{count(0, \"IS_MONSTER && DESC == %\\\"$revealedName\\\"%\")} < 1");
                 search(0,255,[0],"IS_MONSTER && DESC == %\"$revealedName\"%");
+                then;
+                source=4;
+                dest=1;
+                excavate_until("NAME == $revealedName");
             }
         ]
     }
