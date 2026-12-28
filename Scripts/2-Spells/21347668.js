@@ -19,3 +19,4 @@ const searchCondition = "IS_MONSTER && LVL == 1 && NAME == %Purrely%";
             }
         ]
     }
+]
