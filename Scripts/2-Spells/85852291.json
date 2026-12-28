@@ -2,7 +2,7 @@
     {
         "trigger_range":[20,24],
         "options":[
-            "label=Shuffle any number of cards from your hand into the Deck, then draw that same number of cards¬debug¬discard(100, [0], \"\", \"Shuffle cards from your hand into the deck, then close this menu to draw\")¬then¬draw=$num_discarded"
+            "label=Shuffle any number of cards from your hand into the Deck, then draw that same number of cards¬debug¬discard(100, [0], \"true\", \"Shuffle cards from your hand into the deck, then close this menu to draw\")¬then¬draw=$num_discarded"
         ]
     }
 ]
