@@ -1,10 +1,10 @@
 "commands":[
     {
         "trigger_range":[20,24],
-        "msg":"Gain LP or take damage to resolve one of this card's effects?",
+        "msg":"Resolve one of this card's effects?",
         "options":[
-            "label=Gain 500 LP¬add_lp=500",
-            "label=Take 500 damage, then add 1 \"Vaalmonica\" Spell/Trap from your Deck to your hand¬search(0, 255, [0], \"NAME == %Vaalmonica% && spell_trap == %ATTR%\")¬add_lp=-500"
+            "label=Gain 500 LP, then place 1 card from your hand on the bottom of the Deck, then draw 2 cards¬add_lp=500¬discard(1, [0], \"true\", \"Place 1 card from your hand on the bottom of the Deck\")¬then¬break_if(\"$desc_discarded == %$desc_\")¬draw(2)",
+            "label=Take 500 damage, then add 1 \"Vaalmonica\" Spell/Trap from your Deck to your hand¬add_lp=-500¬search(0, 255, [0], \"NAME == %Vaalmonica% && spell_trap == %ATTR%\")"
         ]
     }
 ]
