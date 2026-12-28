@@ -11,6 +11,9 @@ const searchCondition = "IS_MONSTER && LVL == 1 && NAME == %Purrely%";
             {
                 "label":"Each player gains 1000 LP, then discard 1 card, and if you do, Special Summon 1 Level 1 \"Purrely\" monster from your Deck",
                 "script":{
+                    opp;
+                    add_lp=1000;
+                    self;
                     add_lp=1000;
                     discard(1);
                     then;
