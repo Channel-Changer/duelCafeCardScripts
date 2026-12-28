@@ -4,7 +4,7 @@ const archetype = "Vaalmonica";
     {
         "trigger_range":[23,24],
         "options":[
-            "label=Scale \"Angello $archetype\" in your other Pendulum Zone¬source=0¬dest={|{{$trigger-23}-1}|+23}¬target=3048768¬place=1"
+            "label=Scale \"Angello $archetype\" in your other Pendulum Zone¬debug¬is_cost¬discard(1)¬then¬is_eff¬source=0¬dest={|{{$trigger-23}-1}|+23}¬target=3048768¬place=1"
         ]
     },
     {
