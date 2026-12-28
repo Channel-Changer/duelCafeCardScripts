@@ -1,6 +1,6 @@
 const archetype = "Purrely";
 const searchCondition = "NAME == %$archetype% && FRAME != %quick%";
-const spellCondition = "IS_SPELL_OR_TRAP && NAME == %archetype% && FRAME == %quick%";
+const spellCondition = "IS_SPELL_OR_TRAP && NAME == %$archetype% && FRAME == %quick%";
 
 "commands":[
     {
