@@ -4,7 +4,7 @@ const archetype = "Vaalmonica";
     {
         "trigger_range":[23,24],
         "options":[
-            "label=Scale \"Dimonno $archetype\" in your other Pendulum Zone¬source=0¬dest={|{{$trigger-23}-1}|+23}¬target=30432463¬place=1"
+            "label=Scale \"Dimonno $archetype\" in your other Pendulum Zone¬debug¬is_cost¬discard(1)¬then¬source=0¬dest={|{{$trigger-23}-1}|+23}¬target=30432463¬place=1"
         ]
     },
     {
