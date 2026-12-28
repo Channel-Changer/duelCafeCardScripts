@@ -16,12 +16,8 @@ const spellCondition = "IS_SPELL_OR_TRAP && NAME == %$archetype% && FRAME == %qu
     },
     {
         "conditions":{
-            "AND":[
-                {
-                    "control_self":"$spellCondition",
-                    "zone":2
-                }
-            ]
+            "control_self":"$spellCondition",
+            "zone":2
         },
         "msg":"Resolve $name's ignition effect?",
         "options":[
