@@ -2,7 +2,7 @@ const patron = "Power Patron";
 const artmage = "Artmage";
 const nerva = "Nerva the Power Patron of Creation";
 const banish = "Banish the top 3 cards of your Deck face-down";
-const searchCondition = "(IS_MONSTER && NAME != Vidolium the Unstable Power Patron of Unity && (NAME == %$patron% || NAME == %$artmage% || DESC == %his card is always treated as a \\\"$patron\\\" card%)) && NAME != $name";
+const searchCondition = "(IS_MONSTER && NAME != Vidolium the Unstable Power Patron of Unity && TYPES != fusion && TYPES != link && TYPES != xyz && TYPES != synchro && (NAME == %$patron% || NAME == %$artmage% || DESC == %his card is always treated as a \\\"$patron\\\" card%)) && NAME != $name";
 
 "commands":[
     {
@@ -13,7 +13,7 @@ const searchCondition = "(IS_MONSTER && NAME != Vidolium the Unstable Power Patr
         "trigger":4,
         "msg":"Resolve $name's effect when added to face-up Extra Deck?",
         "options":[
-            "label=Special Summon 1 \"$patron\" or \"$artmage\" monster from your Deck or face-up Extra Deck, except \"$name\"¬search(0,255,[0],\"$searchCondition\")"
+            "label=Special Summon 1 \"$patron\" or \"$artmage\" monster from your Deck or face-up Extra Deck, except \"$name\"¬search(0,255,[0,1],\"$searchCondition\")"
         ]
     },
     {
