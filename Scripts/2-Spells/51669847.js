@@ -9,7 +9,7 @@
                 break_if("$num_searched != 1");
                 $revealedName=$name_searched;
                 $revealedDesc=$desc_searched;
-                discard(1, [5], "true", "Banish (face-down) 1 card from your hand");
+                discard(1,[5],"true","Banish (face-down) 1 card from your hand");
                 then;
                 break_if("{count(0, \"IS_MONSTER && $revealedDesc == %\\\"NAME\\\"%\")} < 1");
                 search(0,255,[0],"IS_MONSTER && $revealedDesc == %\\\"NAME\\\"%");
