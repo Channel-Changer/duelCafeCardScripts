@@ -1,8 +1,0 @@
-"commands":[
-    {
-        "trigger":2,
-        "options":[
-            "label=Send 5 cards from your Deck to the GY¬source=0¬dest=2¬rand=5"
-        ]
-    }
-]
