@@ -14,7 +14,7 @@ const searchCondition = "IS_MONSTER && TYPES == ritual && LVL <= 7";
                 search(0,255,[0],"$searchCondition");
                 then;
                 break_if("{count(2,\"ATTR == spell && FRAME == %ritual%\")} < 1");
-                search(2,255,[2],"ATTR == spell && FRAME == %ritual%")
+                search(2,255,[2],"ATTR == spell && FRAME == %ritual%");
             }
         ]
     }
