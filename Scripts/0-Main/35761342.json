@@ -9,7 +9,7 @@
     { 
     "msg":"Resolve $name's ignition effect?",
     "options":[
-      "label=Add up to 2 of your face-down banished \"Trirealm Rift\" monsters with different names to your hand¬search(3,255,[3],\"IS_MONSTER\")"
+      "label=Add up to 2 of your face-down banished \"Trirealm Rift\" monsters with different names to your hand¬search(3,255,[3],\"IS_MONSTER && NAME == %Trirealm Rift%\")"
     ]
   }
 ]
