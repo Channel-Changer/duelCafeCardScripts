@@ -1,0 +1,15 @@
+"commands":[
+    {
+        "trigger_range":[10,14],
+        "msg":"Resolve $name's mandatory effect?",
+        "options":[
+            "label=Banish the top card of your Deck face-down¬source=0¬dest=5¬rand=1"
+        ]
+    },
+    { 
+    "msg":"Resolve $name's ignition effect?",
+    "options":[
+      "label=Add up to 2 of your face-down banished \"Trirealm Rift\" monsters with different names to your hand¬search(3,255,[3],\"IS_MONSTER\")"
+    ]
+  }
+]
