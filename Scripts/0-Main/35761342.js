@@ -1,3 +1,5 @@
+const searchCondition = "IS_MONSTER && NAME == %Trirealm Rift%";
+
 "commands":[
     {
         "trigger_range":[10,14],
@@ -8,12 +10,12 @@
     },
     {
         "conditions":{
-            "control_self":"IS_MONSTER && NAME == %Trirealm Rift%",
+            "control_self":"$searchCondition",
             "zone":5
         },
         "msg":"Resolve $name's ignition effect?",
         "options":[
-              "label=Add up to 2 of your face-down banished \"Trirealm Rift\" monsters with different names to your hand¬search(3,255,[3],\"IS_MONSTER && NAME == %Trirealm Rift% && LOCATION == 5\")"
+              "label=Add up to 2 of your face-down banished \"Trirealm Rift\" monsters with different names to your hand¬search(3,255,[3],\"$searchCondition && LOCATION == 5\")"
         ]
     }
 ]
