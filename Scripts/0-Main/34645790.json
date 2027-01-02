@@ -9,9 +9,13 @@
         ]
     },
     {
+        "conditions":{
+            "control_self":"IS_MONSTER && LVL >= 5 && NAME == %Trirealm Rift%",
+            "zone":5
+        },
         "msg":"Resolve $name's quick effect?",
         "options":[
-            "label=Special Summon 1 of your face-down banished Level 5 or higher \"Trirealm Rift\" monsters¬search(3,255,[3],\"IS_MONSTER && LVL >= 5 && NAME == %Trirealm Rift%\")"
+            "label=Special Summon 1 of your face-down banished Level 5 or higher \"Trirealm Rift\" monsters¬search(3,255,[3],\"IS_MONSTER && LVL >= 5 && NAME == %Trirealm Rift% && LOCATION == 5\")"
         ]
     }
 ]
